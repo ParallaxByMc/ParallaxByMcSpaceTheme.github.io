@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101c35;
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            font-size: 55px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #00d4ff;
+            font-size: 18px;
+            letter-spacing: 3px;
+        }
+
+        .profile-container {
+            margin-bottom: 20px;
+        }
+
+        .profile-container img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #00d4ff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #101c35;
+            margin-bottom: 15px;
+            border-left: 5px solid #00bcd4;
+            padding-left: 12px;
+        }
+
+        .education-item {
+            padding: 12px;
+            margin: 10px 0;
+            background: #f0f5fa;
+            border-radius: 8px;
+        }
+
+        .education-item h3 {
+            color: #087e9c;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tags span {
+            background: #101c35;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        a {
+            color: #008eae;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #101c35;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 22px;
+            }
+
+            .profile-container img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="profile-container">
+            <img src="regie.png" alt="Regie M. Rodelas">
+        </div>
+
+        <h1>REGIE M. RODELAS</h1>
+        <p>BSIT 1-5</p>
+
+        <p style="color:white; font-size:14px; margin-top:10px;">
+            PERSONAL PORTFOLIO
+        </p>
+
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Regie M. Rodelas.
+                I am a first-year Bachelor of Science in
+                Information Technology student. I am a
+                creative and hardworking person who enjoys
+                learning new things and improving my skills.
+                I am also interested in technology, video
+                editing, and exploring new ideas.
+            </p>
+        </section>
+
+        <section>
+            <h2>Educational Background</h2>
+
+            <div class="education-item">
+                <h3>Elementary</h3>
+                <p>School Name: PANDAWAN ELEMENTARY SCHOOL</p>
+            </div>
+
+            <div class="education-item">
+                <h3>Junior High School</h3>
+                <p>School Name: HALANG INTERESTED NATIONAL HIGHSCHOOL</p>
+            </div>
+
+            <div class="education-item">
+                <h3>Senior High School</h3>
+                <p>School Name: CAVITE COMMUNITY ACADEMY INC,</p>
+            </div>
+
+            <div class="education-item">
+                <h3>College</h3>
+                <p>Cavite State University - Tanza Campus</p>
+                <p>BSIT 1-5</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>My Skills</h2>
+            <div class="tags">
+                <span>Creativity</span>
+                <span>Video Editing</span>
+                <span>Communication</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>My Interests</h2>
+            <div class="tags">
+                <span>Video Editing</span>
+                <span>Jogging</span>
+                <span>Technology</span>
+                <span>Learning New Things</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+
+            <p>
+                <strong>Facebook:</strong>
+                <a href="https://www.facebook.com/regie.dula.1"
+                   target="_blank">
+                    Click to visit my account
+                </a>
+            </p>
+
+            <p>
+                <strong>Gmail:</strong>
+                <a href="mailto:regierodelas17@gmail.com">
+                    Click to send email
+                </a>
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© Regie Rodelas | Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
