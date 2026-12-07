@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mc Portfolio</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: white;
+      background: #060B1F;
+    }
+    
+    
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 10% 10%, #1d3185, transparent 45%),
+        radial-gradient(circle at 90% 20%, #b8861f, transparent 45%);
+    }
+    
+    
+    .glass, side-glass {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.17);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.5);
+    }
+    
+    .page {
+      margin: 0 auto;
+      padding: 30px 20px;
+      gap: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1000px;
+    }
+    
+    .content {
+      gap: 30px;
+      flex-direction: column;
+      flex: 3 1 400px;
+      display: flex;
+    }
+    
+    .side {
+      flex: 1 1 260px;
+      align-self: flex-start;
+    }
+    
+    .profile {
+      border: 2px solid #E8B84A;
+      height: 150px;
+      width: 150px;
+      border-radius: 150px;
+      object-fit: cover;
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.85);
+    }
+    
+    h1 { margin: 6px; 0px; font-size: 30px; color: #E8B84A;}
+    h2 { margin-top: 0; color: #E8B84A; text-shadow: 0px 0px 32px rgba(232, 184, 74, 0.25); }
+    h3 { margin: 0; width: 180px; font-size: 16px; }
+    p { margin-top: 0; }
+    a { color: #E8B84A;}
+    
+    nav a {
+      color: #90B0C7;
+      display: block;
+      text-decoration: none;  
+      padding 5px 0;
+    }
+    
+    
+    .nv {
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.37);
+      backdrop-filter: blur(18px);
+      padding: 1px 8px;
+      border-radius: 12px;
+      gap: 16px 20px;
+      margin: 10px 0;
+      font-weight: bold;
+      color: #CFE0EE;
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.15);
+      transition: transform 0.3s ease;
+    }
+    
+    .nv:active {
+      transform: scale(1.05);
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.85);
+    }
+    
+    .nv:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.85);
+    } 
+    
+    nv a:hover {
+      color: #E8B84A;
+      text-shadow: 0px 0px 32px rgba(232, 184, 74, 1.25);
+      font-weight: bold;
+    }
+    
+    .btn {
+      background: #E8B84A;
+      color: #1A1200 !important;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      margin-top: 16px;
+      display: inline-block;
+      transition: transform 0.3s ease;
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.25);
+      transform: scale(1.08);
+    }
+    
+    .btn:hover {
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 1.25);
+      transform: scale(1.08);
+      
+    }.btn:active {
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 1.25);
+      transform: scale(1.08);
+    }
+    
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.17);
+      gap: 6px 24px;
+      padding: 16px 0px;
+    }
+    
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      transition: transform 0.3s ease;
+      margin: 20px;
+    }
+    
+    .gallery:active, .gallery:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 0px 32px rgba(232, 184, 74, 0.25);
+    }
+    
+    .gallery img {
+      width: 200px;
+      height: 150px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-radius: 10px;
+      object-fit: cover;
+      asaspect-ratio: 16 / 9;
+    }
+    
+    .icon {
+      width: 22px;
+      height: 22px;
+      vertical-align: middle;
+      margin-right: 8px;
+}
+
+    i {
+      color: #E8B84A;
+    }
+
+    a {
+      text-decoration: none;
+      margin: 10px;
+    }
+    
+    b {
+      color: #E8B84A;
+    }
+    
+    h4 {
+      margin: 14px 0 8px;
+      color: #E8B84A;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <div class="page">
+    
+    
+      
+      <div class="side glass" id="profile"> <!--Profile-->
+        <img src="pfp.jpg" class="profile" alt="Mc Shane Gianan Profile">
+        <h1>Mc Shane Gianan</h1>
+        <p>Student, aspiring game developer | hacker</p>
+        
+        <nav>
+          <a class="nv" href="#home">Home</a>
+          <a class="nv" href="#about">About Me</a>
+          <a class="nv" href="#education">Educational Background</a>
+          <a class="nv" href="#skills">Skills and interests</a>
+          <a class="nv" href="#project">Projects and achievements</a>
+          <a class="nv" href="#contact">Contact info</a>
+        </nav>
+        
+        <a class="btn" href="mailto: mcshanegianan7@gmail.com">Email Me</a>
+      </div>
+      
+      <div class="content">
+        
+        <div class="glass" id="home"> <!--Home-->
+          <h2>Home</h2>
+          
+          <p>I’m <b>Mc Shane Gianan</b>, an aspiring game developer with experience in game projects, video editing, and photo manipulation. This portfolio showcases my work and skills.</p>
+          
+        </div>
+        
+        <div class="glass" id="about"> <!--About-->
+          <h2>About Me</h2>
+          
+          <p>I’m a student who loves creating things, especially my own games. I’ve worked on projects like the AHH DADII FPS Game and a Minecraft patch, and I’m always looking for ways to improve my game development skills. Outside of coding, I enjoy video editing, film making, and photo manipulation. I also like to stay active through calisthenics and arm wrestling, and I try to bring the same discipline and hard work into everything I do.</p>
+          
+        </div>
+        
+        
+        <div class="glass" id="education"> <!--Education-->
+          <h2>Educational Background</h2>
+          
+          <div class="row">
+            <h3>Senior High School</h3>
+            <p>Cavite Community Academy Inc.</p>
+          </div>
+          
+          <div class="row">
+            <h3>Junior High School</h3>
+            <p>Naic Integrated National High School Halang</p>
+          </div>
+          
+          <div class="row">
+            <h3>Elementary</h3>
+            <p>Calubcob Elementary School</p>
+          </div>
+        </div>
+        
+        
+        <div class="glass" id="skills"> <!--Skills-->
+          <h2>Skills</h2>
+          
+          <div class="row">
+            <ul>
+              <li>Video Editing</li>
+              <li>Photo Manipulation</li>
+              <li>Game Developing</li>
+              <li>Wev Developing</li>
+              <li>Creating a spyware (For Educational)</li>
+              <li>Reverse Engineering</li>
+            </ul>
+          </div>
+          
+          
+          <h2>Interest</h2>
+          
+          <div class="row">
+            <ul>
+              <li>Video Editing</li>
+              <li>Photo manipulation</li>
+              <li>Creating a web</li>
+              <li>Creating my own game</li>
+              <li>Cracking apps / games</li>
+              <li>Calisthenics</li>
+              <li>Arm wrestling</li>
+              <li>Muay Thai</li>
+            </ul>
+          </div>
+        </div>
+        
+        
+        <div class="glass" id="project"> <!--Project-->
+          <h2>Project and Achievements</h2>
+          
+          <div class="row">
+            <h3>Project: </h3>
+            <ul>
+              <li><b>AHH DADII FPS GAME</b></li>
+              </ul>
+              
+              <div class="row">
+              
+              <h4>Official Gameplay</h4>
+              
+              <div class="gallery">
+              <img src="fps/day.png" alt="Fps Game">
+              </div>
+              
+              <div class="gallery">
+              <img src="fps/night.png" alt="Fps Game">
+              </div>
+              
+              <div class="gallery">
+              <img src="fps/scopeday.png" alt="Fps Game">
+              </div>
+              
+              </div>
+              
+              <div class="row">
+              
+              
+              <h4>Beta Test: </h4>
+              
+              <div class="gallery">
+                <img src="fps/beta1.jpeg">
+              </div>
+              
+              <div class="gallery">
+                <img src="fps/beta2.jpeg">
+              </div>
+              
+              <div class="gallery">
+                <img src="fps/beta3.jpg">
+              </div>
+            
+            </div>
+            
+            <ul>
+              <li><b>MINECRAFT PATCH</b></li>
+              </ul>
+              <h4>Official Gameplay: </h4>
+              
+              <div class="gallery">
+                <img src="mc/mcstudio.jpg">
+              </div>
+              
+              <div class="gallery">
+                <img src="mc/office.png">
+              </div>
+              
+              <div class="gallery">
+                <img src="mc/mountain.png">
+              </div>
+            
+          </div>
+
+
+  
+          
+            
+            <div class="row">
+              <h3>Achievement</h3>
+              <ul>
+                <li><b>MDRRMO</b> Certificate First aid / Bandaging</li>
+                <li><b>NC2</b> Certificate</li>
+              </ul>
+            </div>
+        </div>
+        
+        
+        <div class="glass" id="contact"> <!--Contact-->
+          <h2>Contact Information</h2>
+          <p>If you interest to work with me or talk about creating my games and my editing skills? Contact me.</p>
+          
+          <p><i class="fa-solid fa-envelope"></i> <a href="mailto:mcshanegianan7@gmail.com">Email</a></p>
+          <p><i class="fa-brands fa-facebook"></i> <a href="https://www.facebook.com/profile.php?id=61595269314512" target="_blank">Facebook</a></p>
+          <p><i class="fa-brands fa-tiktok"></i> <a href="https://www.tiktok.com/@mczhn72?_r=1&_t=ZS-9BpZZRCdCQY" target="_blank">TikTok</a></p>
+          
+          <nav>
+            <a class="nv" href="#profile">Home Profile</a>
+          </nav>
+          
+        </div>
+        
+      </div>
+  
+    
+    
+  </div>
+</body>
+
+</html>
